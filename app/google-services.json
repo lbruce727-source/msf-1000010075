@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "926140549911",
+    "project_id": "abdelhak-tv",
+    "storage_bucket": "abdelhak-tv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926140549911:android:dc3acb09afa8bf75684552",
+        "android_client_info": {
+          "package_name": "com.abdelhak.haktv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzKnuY10PovVuFxtLcEjXwgxaAwRXK3qw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
